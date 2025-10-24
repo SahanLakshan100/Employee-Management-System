@@ -1,0 +1,11 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\EmployeeManagement",
+    "\\EmployeeManagement\\Controllers",
+    "\\EmployeeManagement\\Data",
+    "\\EmployeeManagement\\Data\\Migrations"
+  ],
+  "SelectedNode": "\\EmployeeManagement\\Data\\ApplicationDbContext.cs",
+  "PreviewInSolutionExplorer": false
+}
